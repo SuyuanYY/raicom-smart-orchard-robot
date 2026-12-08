@@ -28,8 +28,8 @@ The six-axis arm reaches for an orange fruit prop, closes the gripper, and lifts
 
 ![The green robot arm closes its gripper around an orange fruit prop and lifts it](demos/fruit-pickup.gif)
 
-### Course run
+### Competition run
 
-An overhead view makes it easier to follow the robot’s route between marked sections of the course.
+Recorded during the 2024 RAICOM Smart Orchard competition, this clip shows our robot navigating the course.
 
-![An overhead view of the robot travelling along the perimeter of the Smart Orchard course](demos/competition-arena-run.gif)
+![The Smart Orchard robot on the marked course during the RAICOM competition](demos/competition-arena-run.gif)
